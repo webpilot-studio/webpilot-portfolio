@@ -1,0 +1,12 @@
+# WebPilot website: plain static HTML/CSS/JS, no framework and no build step.
+# Netlify publishes the `public` folder as-is.
+[build]
+  publish = "public"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
